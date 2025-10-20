@@ -7,11 +7,6 @@ from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
 from nltk.stem import WordNetLemmatizer
 
-# First download
-#nltk.download('punkt_tab')
-#nltk.download('stopwords')
-#nltk.download('wordnet')
-
 texto = input("Digite o texto a ser pré-processado: ")
 
 # All the text in lower case
